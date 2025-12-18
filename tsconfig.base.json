@@ -14,7 +14,29 @@
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
-    "paths": {}
+    "paths": {
+      "mf1/Module": ["apps/mf1/src/app/remote-entry/entry-module.ts"],
+      "mf2/Module": ["apps/mf2/src/app/remote-entry/entry-module.ts"],
+      "@nx-angular-rspack-boilerplate/shell-lib": [
+        "libs/shell-lib/src/index.ts"
+      ],
+      "@nx-angular-rspack-boilerplate/mf1-lib": ["libs/mf1-lib/src/index.ts"],
+      "@nx-angular-rspack-boilerplate/mf2-lib": ["libs/mf2-lib/src/index.ts"],
+      "@nx-angular-rspack-boilerplate/services": [
+        "libs/common/services/src/index.ts"
+      ],
+      "@nx-angular-rspack-boilerplate/utils": [
+        "libs/common/utils/src/index.ts"
+      ],
+      "@nx-angular-rspack-boilerplate/interfaces": [
+        "libs/common/interfaces/src/index.ts"
+      ],
+      "@nx-angular-rspack-boilerplate/constants": [
+        "libs/common/constants/src/index.ts"
+      ],
+      "@nx-angular-rspack-boilerplate/ui-lib": ["libs/ui-lib/src/index.ts"],
+      "@nx-angular-rspack-boilerplate/styles": ["libs/styles/src/index.ts"]
+    }
   },
   "exclude": ["node_modules", "tmp"]
 }

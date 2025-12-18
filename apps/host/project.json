@@ -20,7 +20,13 @@
       "executor": "@nx/web:file-server",
       "options": {
         "buildTarget": "host:build",
+        "port": 4200,
         "spa": true
+      }
+    },
+    "serve": {
+      "options": {
+        "port": 4200
       }
     }
   }
