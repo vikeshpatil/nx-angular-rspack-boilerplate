@@ -1,0 +1,45 @@
+<div class="home-container">
+  <div class="hero-section">
+    <h1>Welcome to {{ appName }}</h1>
+    <p class="version">Version {{ appVersion }}</p>
+    <p class="subtitle">Shell Application - Module Federation Host</p>
+  </div>
+
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Application Info</h3>
+      <p><strong>Name:</strong> {{ appName }}</p>
+      <p><strong>Version:</strong> {{ appVersion }}</p>
+      <p><strong>API Base URL:</strong> {{ apiBaseUrl }}</p>
+    </div>
+
+    <div class="info-card">
+      <h3>Features</h3>
+      <ul>
+        <li>Module Federation</li>
+        <li>Lazy Loading</li>
+        <li>Shared Libraries</li>
+        <li>Rspack Bundling</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="actions-section">
+    <lib-button
+      label="Explore Application"
+      variant="primary"
+      size="large"
+      [disabled]="isLoading"
+      (clicked)="onExploreClick()"
+    ></lib-button>
+  </div>
+
+  <div class="response-section" *ngIf="!isEmptyResponse() && apiResponse">
+    <div [class.success]="apiResponse.success" [class.error]="!apiResponse.success">
+      <h3>{{ apiResponse.success ? 'Success' : 'Error' }}</h3>
+      <p>{{ apiResponse.message }}</p>
+      <p *ngIf="apiResponse.data"><small>Data: {{ apiResponse.data }}</small></p>
+      <p><small>Timestamp: {{ apiResponse.timestamp | date: 'short' }}</small></p>
+    </div>
+  </div>
+</div>

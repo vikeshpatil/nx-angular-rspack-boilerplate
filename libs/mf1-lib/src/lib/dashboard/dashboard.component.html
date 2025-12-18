@@ -1,0 +1,30 @@
+<div class="dashboard-container">
+  <h1>MF1 Dashboard</h1>
+  <div class="info-section">
+    <p><strong>App Name:</strong> {{ appName }}</p>
+    <p><strong>API Version:</strong> {{ apiVersion }}</p>
+    <p><strong>Current Date:</strong> {{ currentDate }}</p>
+  </div>
+
+  <div class="user-section" *ngIf="user">
+    <h2>User Information</h2>
+    <p><strong>Name:</strong> {{ user.name }}</p>
+    <p><strong>Email:</strong> {{ user.email }}</p>
+    <p><strong>Role:</strong> {{ user.role }}</p>
+  </div>
+
+  <div class="actions-section">
+    <lib-button
+      [label]="buttonLabel"
+      variant="primary"
+      size="large"
+      (clicked)="onButtonClick()"
+    ></lib-button>
+  </div>
+
+  <lib-notification
+    title="Dashboard Notification"
+    message="This is a shared feature component from the feature lib"
+    type="info"
+  ></lib-notification>
+</div>

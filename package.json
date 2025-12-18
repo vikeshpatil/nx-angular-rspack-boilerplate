@@ -1,9 +1,10 @@
 {
-  "name": "@nx-angular-rspack-boilerplate/source",
+  "name": "nx-angular-rspack-boilerplate",
   "version": "0.0.0",
   "license": "MIT",
   "scripts": {},
   "private": true,
+  "sideEffects": false,
   "dependencies": {
     "@angular/common": "~20.3.0",
     "@angular/compiler": "~20.3.0",

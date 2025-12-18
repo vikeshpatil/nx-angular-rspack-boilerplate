@@ -1,0 +1,53 @@
+<div class="profile-container">
+  <h1>MF2 Profile</h1>
+  <div class="profile-info" *ngIf="user">
+    <div class="info-row">
+      <strong>ID:</strong>
+      <span>{{ user.id }}</span>
+    </div>
+    <div class="info-row">
+      <strong>Name:</strong>
+      <span>{{ user.name }}</span>
+    </div>
+    <div class="info-row">
+      <strong>Email:</strong>
+      <span [class.valid-email]="isValidEmailFormat">{{ user.email }}</span>
+      <span *ngIf="isValidEmailFormat" class="validation-badge">✓ Valid</span>
+    </div>
+    <div class="info-row">
+      <strong>Role:</strong>
+      <span>{{ user.role }}</span>
+    </div>
+    <div class="info-row">
+      <strong>Created At:</strong>
+      <span>{{ user.createdAt | date: 'short' }}</span>
+    </div>
+  </div>
+
+  <div class="settings-section">
+    <h2>Settings</h2>
+    <p>Page Size: {{ pageSize }}</p>
+    <p>Max Page Size: {{ maxPageSize }}</p>
+  </div>
+
+  <div class="actions-section">
+    <lib-button
+      label="Save Profile"
+      variant="primary"
+      size="medium"
+      (clicked)="onSaveClick()"
+    ></lib-button>
+    <lib-button
+      label="Delete Profile"
+      variant="danger"
+      size="medium"
+      (clicked)="onDeleteClick()"
+    ></lib-button>
+  </div>
+
+  <lib-notification
+    title="Profile Notification"
+    message="This is a shared feature component from the feature lib"
+    type="success"
+  ></lib-notification>
+</div>

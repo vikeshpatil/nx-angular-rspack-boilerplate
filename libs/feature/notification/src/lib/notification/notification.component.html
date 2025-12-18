@@ -1,0 +1,32 @@
+<div class="notification-container" [ngClass]="notificationClass">
+  <div class="notification-header">
+    <h3>{{ title }}</h3>
+    <span class="notification-date">{{ currentDate }}</span>
+  </div>
+  
+  <div class="notification-body">
+    <p>{{ message }}</p>
+    <p class="app-name">App: {{ appName }}</p>
+  </div>
+
+  <div class="notification-actions">
+    <lib-button
+      label="Refresh"
+      variant="primary"
+      size="small"
+      (clicked)="onRefresh()"
+    ></lib-button>
+    <lib-button
+      label="Dismiss"
+      variant="secondary"
+      size="small"
+      (clicked)="onDismiss()"
+    ></lib-button>
+  </div>
+
+  <div class="notification-response" *ngIf="apiResponse">
+    <p [class.success]="apiResponse.success" [class.error]="!apiResponse.success">
+      {{ apiResponse.message }}
+    </p>
+  </div>
+</div>

@@ -23,11 +23,14 @@
       "@common/constants": ["libs/common/constants/src/index.ts"],
       "@common/ui-lib": ["libs/ui-lib/src/index.ts"],
       "@common/styles": ["libs/styles/src/index.ts"],
-      "@nx-angular-rspack-boilerplate/mf2-lib": ["libs/mf2-lib/src/index.ts"],
-      "@nx-angular-rspack-boilerplate/mf1-lib": ["libs/mf1-lib/src/index.ts"],
-      "@nx-angular-rspack-boilerplate/shell-lib": [
-        "libs/shell-lib/src/index.ts"
-      ]
+      "@boilerplate/mf2-lib": ["libs/mf2-lib/src/index.ts"],
+      "@boilerplate/mf1-lib": ["libs/mf1-lib/src/index.ts"],
+      "@boilerplate/shell-lib": ["libs/shell-lib/src/index.ts"],
+      "@boilerplate/shell-lib/routes/*": ["libs/shell-lib/src/lib/routes/*"],
+      "@boilerplate/mf1-lib/routes/*": ["libs/mf1-lib/src/lib/routes/*"],
+      "@boilerplate/mf2-lib/routes/*": ["libs/mf2-lib/src/lib/routes/*"],
+      "@boilerplate/feature/notification": ["libs/feature/notification/src/index.ts"],
+      
     }
   },
   "exclude": ["node_modules", "tmp"]

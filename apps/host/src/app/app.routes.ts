@@ -1,4 +1,3 @@
-import { NxWelcome } from './nx-welcome';
 import { Route } from '@angular/router';
 
 export const appRoutes: Route[] = [
@@ -12,6 +11,9 @@ export const appRoutes: Route[] = [
   },
   {
     path: '',
-    component: NxWelcome,
+    loadChildren: () =>
+      import('@boilerplate/shell-lib/routes/home/home-routes-module').then(
+        (m) => m.HomeRoutesModule
+      ),
   },
 ];

@@ -1,4 +1,11 @@
 import { Route } from '@angular/router';
-import { RemoteEntry } from './entry';
 
-export const remoteRoutes: Route[] = [{ path: '', component: RemoteEntry }];
+export const remoteRoutes: Route[] = [
+  {
+    path: '',
+    loadChildren: () =>
+      import(
+        '@boilerplate/mf1-lib/routes/dashboard/dashboard-routes-module'
+      ).then((m) => m.DashboardRoutesModule),
+  },
+];

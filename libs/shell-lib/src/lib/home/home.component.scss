@@ -1,0 +1,117 @@
+.home-container {
+  padding: 3rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  .hero-section {
+    text-align: center;
+    margin-bottom: 3rem;
+
+    h1 {
+      font-size: 3rem;
+      color: #007bff;
+      margin-bottom: 1rem;
+    }
+
+    .version {
+      font-size: 1.25rem;
+      color: #6c757d;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      color: #495057;
+    }
+  }
+
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+
+    .info-card {
+      background-color: #f8f9fa;
+      padding: 2rem;
+      border-radius: 8px;
+      border: 1px solid #dee2e6;
+
+      h3 {
+        color: #495057;
+        margin-bottom: 1rem;
+        border-bottom: 2px solid #007bff;
+        padding-bottom: 0.5rem;
+      }
+
+      p {
+        margin: 0.75rem 0;
+      }
+
+      ul {
+        list-style-type: none;
+        padding: 0;
+
+        li {
+          padding: 0.5rem 0;
+          padding-left: 1.5rem;
+          position: relative;
+
+          &::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #28a745;
+            font-weight: bold;
+          }
+        }
+      }
+    }
+  }
+
+  .actions-section {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .response-section {
+    margin-top: 2rem;
+
+    div {
+      padding: 1.5rem;
+      border-radius: 8px;
+
+      &.success {
+        background-color: #d4edda;
+        border: 1px solid #c3e6cb;
+        color: #155724;
+
+        h3 {
+          color: #155724;
+          margin-bottom: 0.5rem;
+        }
+      }
+
+      &.error {
+        background-color: #f8d7da;
+        border: 1px solid #f5c6cb;
+        color: #721c24;
+
+        h3 {
+          color: #721c24;
+          margin-bottom: 0.5rem;
+        }
+      }
+
+      p {
+        margin: 0.5rem 0;
+
+        small {
+          display: block;
+          margin-top: 0.5rem;
+          opacity: 0.8;
+        }
+      }
+    }
+  }
+}
