@@ -1,1 +1,1 @@
-export * from './lib/styles/styles';
+export * from './lib/styles/styles.module';

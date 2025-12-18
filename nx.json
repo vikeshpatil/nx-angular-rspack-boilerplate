@@ -57,14 +57,18 @@
       "e2eTestRunner": "none",
       "linter": "eslint",
       "style": "scss",
-      "unitTestRunner": "none"
+      "unitTestRunner": "none",
+      "standalone": false
     },
     "@nx/angular:library": {
       "linter": "eslint",
-      "unitTestRunner": "none"
+      "unitTestRunner": "none",
+      "standalone": false,
+      "style": "scss"
     },
     "@nx/angular:component": {
-      "style": "css"
+      "style": "scss",
+      "standalone": false
     }
   }
 }

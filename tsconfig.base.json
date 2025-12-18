@@ -4,38 +4,38 @@
     "rootDir": ".",
     "sourceMap": true,
     "declaration": false,
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "emitDecoratorMetadata": true,
     "experimentalDecorators": true,
     "importHelpers": true,
-    "target": "es2015",
+    "target": "es2022",
     "module": "esnext",
-    "lib": ["es2020", "dom"],
+    "lib": ["es2022", "dom"],
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
     "paths": {
       "mf1/Module": ["apps/mf1/src/app/remote-entry/entry-module.ts"],
       "mf2/Module": ["apps/mf2/src/app/remote-entry/entry-module.ts"],
-      "@nx-angular-rspack-boilerplate/shell-lib": [
+      "@boilerplate/shell-lib": [
         "libs/shell-lib/src/index.ts"
       ],
-      "@nx-angular-rspack-boilerplate/mf1-lib": ["libs/mf1-lib/src/index.ts"],
-      "@nx-angular-rspack-boilerplate/mf2-lib": ["libs/mf2-lib/src/index.ts"],
-      "@nx-angular-rspack-boilerplate/services": [
+      "@boilerplate/mf1-lib": ["libs/mf1-lib/src/index.ts"],
+      "@boilerplate/mf2-lib": ["libs/mf2-lib/src/index.ts"],
+      "@common/services": [
         "libs/common/services/src/index.ts"
       ],
-      "@nx-angular-rspack-boilerplate/utils": [
+      "@common/utils": [
         "libs/common/utils/src/index.ts"
       ],
-      "@nx-angular-rspack-boilerplate/interfaces": [
+      "@common/interfaces": [
         "libs/common/interfaces/src/index.ts"
       ],
-      "@nx-angular-rspack-boilerplate/constants": [
+      "@common/constants": [
         "libs/common/constants/src/index.ts"
       ],
-      "@nx-angular-rspack-boilerplate/ui-lib": ["libs/ui-lib/src/index.ts"],
-      "@nx-angular-rspack-boilerplate/styles": ["libs/styles/src/index.ts"]
+      "@common/ui-lib": ["libs/ui-lib/src/index.ts"],
+      "@common/styles": ["libs/styles/src/index.ts"]
     }
   },
   "exclude": ["node_modules", "tmp"]

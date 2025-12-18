@@ -1,1 +1,1 @@
-export * from './lib/interfaces/interfaces';
+export * from './lib/interfaces';

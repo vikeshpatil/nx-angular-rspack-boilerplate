@@ -36,8 +36,7 @@
     "serve": {
       "options": {
         "port": 4201
-      },
-      "dependsOn": ["host:serve"]
+      }
     }
   }
 }

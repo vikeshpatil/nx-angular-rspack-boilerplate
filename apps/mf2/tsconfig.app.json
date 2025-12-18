@@ -3,7 +3,7 @@
   "compilerOptions": {
     "outDir": "../../dist/out-tsc",
     "types": [],
-    "target": "ES2020"
+    "target": "ES2022"
   },
   "include": ["src/**/*.ts"],
   "exclude": [
@@ -12,5 +12,5 @@
     "src/**/*.test.ts",
     "src/**/*.spec.ts"
   ],
-  "files": ["src/app/remote-entry/entry-module.ts"]
+  "files": ["src/main.ts"]
 }

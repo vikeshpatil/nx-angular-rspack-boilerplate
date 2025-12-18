@@ -1,1 +1,1 @@
-export * from './lib/ui-lib/ui-lib';
+export * from './lib/button/button.component';
